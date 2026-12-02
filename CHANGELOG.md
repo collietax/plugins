@@ -2,6 +2,10 @@
 
 Also at https://collietax.com/changelog.
 
+## 0.5.9 (2026-12-02)
+
+- The plugin says who prepares and who signs your tax return, the board that licenses each, and where to check a license by name. It also says what your AI agent reads from your files and email, and which agency each form goes to.
+
 ## 0.5.8 (2026-12-02)
 
 - The skills say who prepares and signs your tax return, and link to where you can check their licenses.
