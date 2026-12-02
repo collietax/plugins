@@ -19,7 +19,7 @@ This repository is the CollieTax plugin for Claude Code, claude.ai, Claude Cowor
       codex plugin add collietax@collietax
       codex mcp login collietax
 
-- **Any agent that reads skills**, with [skills.sh](https://skills.sh): `npx skills add collietax/plugins`, then connect https://collietax.com/api/mcp as an MCP server.
+- **Any agent that reads skills**, with [skills.sh](https://skills.sh), whose installer is the `skills` package on npm (source: https://github.com/vercel-labs/skills), pinned here to version 1.10.0: `npx skills@1.10.0 add collietax/plugins`, then connect https://collietax.com/api/mcp as an MCP server.
 
 Any other AI agent: https://collietax.com/mcp/START.md.
 

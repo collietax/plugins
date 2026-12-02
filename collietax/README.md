@@ -18,7 +18,7 @@ The plugin holds three skills, which are instructions your AI agent reads, and t
 - look in your files and your email, where the app it runs in can reach them, for your bank and card statements and last year's tax return; and, only when you agree, create a recurring task in that app that checks your Gmail for a statement and records it, with a repeating event for it in your calendar when the app can write there;
 - upload a document, when it has a shell that reaches collietax.com, by an HTTP PUT (for example with `curl`) to an upload URL on collietax.com that a CollieTax tool returned; without one, it gives you a CollieTax page where you pick the file yourself;
 - read CollieTax's price list, https://collietax.com/pricing.md, when you ask what a service costs;
-- update this plugin when a CollieTax tool result names a newer version of the skills, with the plugin commands of the app it runs in (in Claude Code, `claude plugin marketplace update` and `claude plugin update`; in Codex, `codex plugin marketplace upgrade` and `codex plugin add`), and tell you the steps it cannot do itself.
+- tell you how to update this plugin when a CollieTax tool result names a newer version of the skills. It never updates the plugin itself: you start every update, with the plugin commands of the app it runs in (in Claude Code, `claude plugin marketplace update` and `claude plugin update`; in Codex, `codex plugin marketplace upgrade` and `codex plugin add`).
 
 ## Data
 

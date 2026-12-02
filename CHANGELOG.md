@@ -2,6 +2,10 @@
 
 Also at https://collietax.com/changelog.
 
+## 0.5.10 (2026-12-02)
+
+- Your AI agent no longer updates the plugin itself: it tells you the commands, and you start the update. The plugin's listing says where to check each tax professional's license by name.
+
 ## 0.5.9 (2026-12-02)
 
 - The plugin says who prepares and who signs your tax return, the board that licenses each, and where to check a license by name. It also says what your AI agent reads from your files and email, and which agency each form goes to.
