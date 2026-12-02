@@ -2,6 +2,10 @@
 
 Also at https://collietax.com/changelog.
 
+## 0.5.8 (2026-12-02)
+
+- The skills say who prepares and signs your tax return, and link to where you can check their licenses.
+
 ## 0.5.7 (2026-11-26)
 
 - Smaller fixes to the skills your AI agent follows.

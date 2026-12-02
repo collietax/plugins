@@ -25,6 +25,12 @@ Your AI agent sends the CollieTax MCP server what you tell it and what it reads 
 
 CollieTax keeps your books until you delete them or close your account, and your tax returns, filed forms, their documents and your payment records for at least seven years. It sends a form or a return to the IRS, the Social Security Administration or a state agency only after you confirm or sign it. Its privacy policy, https://collietax.com/privacy, says what it collects, who receives it and how long it keeps it. To disconnect an AI agent, write to hello@collietax.com.
 
+## Who does the licensed work
+
+- **Income tax returns** are prepared and signed by CollieTax's licensed tax professionals (Certified Public Accountants, licensed by a state board of accountancy, and Enrolled Agents, licensed by the IRS), for the United States only, under an engagement letter you sign. Who they are, and where to check each license with its regulator: https://collietax.com/about#about-team.
+- **E-filed forms**: Dolphi, Inc., which operates CollieTax, sends a batch of an IRS form to the IRS, as an Authorized IRS e-file Provider, only once it is confirmed on its CollieTax review page. The IRS tells e-file providers never to share their e-file numbers (IRS Publication 3112), so CollieTax does not publish them.
+- Your AI agent and the CollieTax tools give no tax advice: they keep your books, prepare forms for you to confirm, and gather what your tax professional needs.
+
 ## Money
 
 No CollieTax tool moves money. Money moves only when you act on a CollieTax page, signed in to your account:
