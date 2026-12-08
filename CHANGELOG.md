@@ -2,6 +2,10 @@
 
 Also at https://collietax.com/changelog.
 
+## 0.5.11 (2026-12-08)
+
+- Forms CollieTax does not file itself, including your W-2s, now go through TaxBandits, an e-file provider, to the Social Security Administration, the IRS and your state, once you confirm them.
+
 ## 0.5.10 (2026-12-02)
 
 - Your AI agent no longer updates the plugin itself: it tells you the commands, and you start the update. The plugin's listing says where to check each tax professional's license by name.

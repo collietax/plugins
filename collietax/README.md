@@ -24,7 +24,7 @@ The plugin holds three skills, which are instructions your AI agent reads, and t
 
 Your AI agent sends the CollieTax MCP server what you tell it and what it reads from your documents and email (transactions, payroll figures, questionnaire answers), and uploads the documents themselves (statements, payroll reports, tax forms) to collietax.com. The plugin sends nothing anywhere else.
 
-CollieTax keeps your books until you delete them or close your account, and your tax returns, filed forms, their documents and your payment records for at least seven years. It sends a form to the IRS only after you confirm it, and your tax professional files your income tax return only after you sign it. It does not send W-2s to the Social Security Administration: you download the file from the form's review page and upload it there yourself. It sends no California form to the EDD yet. Its privacy policy, https://collietax.com/privacy, says what it collects, who receives it and how long it keeps it. To disconnect an AI agent, write to hello@collietax.com.
+CollieTax keeps your books until you delete them or close your account, and your tax returns, filed forms, their documents and your payment records for at least seven years. It sends a form only after you confirm it, to the IRS, the Social Security Administration or a state, itself or through TaxBandits, an e-file provider. Your tax professional files your income tax return only after you sign it. Its privacy policy, https://collietax.com/privacy, says what it collects, who receives it and how long it keeps it. To disconnect an AI agent, write to hello@collietax.com.
 
 ## Who does the licensed work
 
