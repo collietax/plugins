@@ -2,7 +2,7 @@
 
 CollieTax is a bookkeeping and tax service for a US business and its owner. Your AI agent connects to it through the CollieTax MCP server, https://collietax.com/api/mcp, to keep a business's books from its bank and card statements, prepare payroll returns, and [file 1099s and W-2s](https://collietax.com/information-returns) once you confirm them. You sign in with OAuth; there are no API keys. More at https://collietax.com.
 
-This repository is the CollieTax plugin for Claude Code, claude.ai, Claude Cowork and Codex. It brings the CollieTax connector and its skills; what they run, what they send where, who does the licensed work and when money moves are in [its README](collietax/README.md).
+This repository is the CollieTax plugin for Claude Code, claude.ai, Claude Cowork and Codex. It brings the CollieTax connector and its skills; what they run, what they send where and when money moves are in [its README](collietax/README.md).
 
 ## Install
 

@@ -23,12 +23,11 @@ The plugin holds two skills, which are instructions your AI agent reads, and the
 
 Your AI agent sends the CollieTax MCP server what you tell it and what it reads from your documents and email (transactions, payroll figures, questionnaire answers), and uploads the documents themselves (statements, payroll reports, tax forms) to collietax.com. The plugin sends nothing anywhere else.
 
-CollieTax keeps your books until you delete them or close your account, and your tax returns, filed forms, their documents and your payment records for at least seven years. It sends a form only after you confirm it, to the IRS, the Social Security Administration or a state, itself or through TaxBandits, an e-file provider. Its privacy policy, https://collietax.com/privacy, says what it collects, who receives it and how long it keeps it. To disconnect an AI agent, write to hello@collietax.com.
+CollieTax keeps your books until you delete them or close your account, and your tax returns, filed forms, their documents and your payment records for at least seven years. It sends a form only after you confirm it, to the IRS, the Social Security Administration or a state, itself or through TaxBandits. Its privacy policy, https://collietax.com/privacy, says what it collects, who receives it and how long it keeps it. To disconnect an AI agent, write to hello@collietax.com.
 
-## Who does the licensed work
+## Tax advice
 
-- **E-filed forms**: Dolphi, Inc., which operates CollieTax, sends a batch of an IRS form to the IRS, as an Authorized IRS e-file Provider, only once it is confirmed on its CollieTax review page. It files for the United States only. The IRS tells e-file providers never to share their e-file numbers (IRS Publication 3112), so CollieTax does not publish them.
-- Your AI agent and the CollieTax tools give no tax advice: they keep your books and prepare forms for you to confirm.
+Your AI agent and the CollieTax tools give no tax advice: they keep your books and prepare forms for you to confirm.
 
 ## Money
 

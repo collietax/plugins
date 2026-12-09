@@ -11,7 +11,7 @@
     {
       "name": "collietax",
       "source": "./collietax",
-      "description": "Bookkeeping and tax forms in your AI agent: keep a business's books from its statements, and prepare payroll returns, W-2s and 1099s for you to review and confirm. Dolphi, Inc., which operates CollieTax, e-files IRS forms as an Authorized IRS e-file Provider. The IRS tells e-file providers never to share their e-file numbers (IRS Publication 3112), so CollieTax does not publish them."
+      "description": "Bookkeeping and tax forms in your AI agent: keep a business's books from its statements, and prepare payroll returns, W-2s and 1099s for you to review and confirm."
     }
   ]
 }
