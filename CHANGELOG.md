@@ -2,6 +2,10 @@
 
 Also at https://collietax.com/changelog.
 
+## 0.5.12 (2026-12-09)
+
+- Smaller fixes to the skills your AI agent follows.
+
 ## 0.5.11 (2026-12-08)
 
 - Forms CollieTax does not file itself, including your W-2s, now go through TaxBandits, an e-file provider, to the Social Security Administration, the IRS and your state, once you confirm them.
