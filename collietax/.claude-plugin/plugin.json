@@ -1,7 +1,7 @@
 {
   "name": "collietax",
   "displayName": "CollieTax",
-  "version": "0.5.13",
+  "version": "0.5.14",
   "description": "Bookkeeping and tax in your AI agent: keep a business's books from its statements, prepare payroll returns, W-2s and 1099s for you to review and confirm, and get an annual income tax return prepared by CollieTax's Enrolled Agents and reviewed and signed by a CPA licensed by the California Board of Accountancy or an IRS Enrolled Agent, for the United States only. License numbers are not listed: check each professional by name with the California Board of Accountancy or in the IRS Directory of Federal Tax Return Preparers; who they are is at https://collietax.com/about#about-team. Dolphi, Inc., which operates CollieTax, e-files IRS forms as an Authorized IRS e-file Provider. The IRS tells e-file providers never to share their e-file numbers (IRS Publication 3112), so CollieTax does not publish them.",
   "author": {
     "name": "CollieTax",
