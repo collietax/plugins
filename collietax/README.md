@@ -1,0 +1,39 @@
+# CollieTax
+
+CollieTax gives your AI agent a bookkeeping and tax service. It keeps a business's books from its bank and card statements and shows its reports; and it prepares federal and California payroll returns and business forms (Forms 941, 940, W-2, 1099, 1095-C and others) and extensions for you to review and confirm.
+
+## Use it
+
+Install the plugin, then sign in to your CollieTax account: in claude.ai and Cowork, connect CollieTax on the plugin's Connectors tab; in Claude Code, from `/mcp`; in Codex, with `codex mcp login collietax`. Then, in a conversation:
+
+- send a bank or card statement and ask your AI agent to keep your books;
+- send a payroll report and ask it to prepare your quarterly Form 941.
+
+## What it runs
+
+The plugin holds two skills, which are instructions your AI agent reads, and the address of one MCP server, https://collietax.com/api/mcp. It has no scripts, hooks or programs. The skills tell your AI agent to:
+
+- call the CollieTax MCP server's tools, under the account you signed in with;
+- look in your files and your email, where the app it runs in can reach them, for your bank and card statements and last year's tax return; and, only when you agree, create a recurring task in that app that checks your Gmail for a statement and records it, with a repeating event for it in your calendar when the app can write there;
+- upload a document, when it has a shell that reaches collietax.com, by an HTTP PUT (for example with `curl`) to an upload URL on collietax.com that a CollieTax tool returned; without one, it gives you a CollieTax page where you pick the file yourself;
+- read CollieTax's price list, https://collietax.com/pricing.md, when you ask what a service costs;
+- tell you how to update this plugin when a CollieTax tool result names a newer version of the skills. It never updates the plugin itself: you start every update, with the plugin commands of the app it runs in (in Claude Code, `claude plugin marketplace update` and `claude plugin update`; in Codex, `codex plugin marketplace upgrade` and `codex plugin add`).
+
+## Data
+
+Your AI agent sends the CollieTax MCP server what you tell it and what it reads from your documents and email (transactions, payroll figures, questionnaire answers), and uploads the documents themselves (statements, payroll reports, tax forms) to collietax.com. The plugin sends nothing anywhere else.
+
+CollieTax keeps your books until you delete them or close your account, and your tax returns, filed forms, their documents and your payment records for at least seven years. It sends a form only after you confirm it, to the IRS, the Social Security Administration or a state, itself or through TaxBandits, an e-file provider. Its privacy policy, https://collietax.com/privacy, says what it collects, who receives it and how long it keeps it. To disconnect an AI agent, write to hello@collietax.com.
+
+## Who does the licensed work
+
+- **E-filed forms**: Dolphi, Inc., which operates CollieTax, sends a batch of an IRS form to the IRS, as an Authorized IRS e-file Provider, only once it is confirmed on its CollieTax review page. It files for the United States only. The IRS tells e-file providers never to share their e-file numbers (IRS Publication 3112), so CollieTax does not publish them.
+- Your AI agent and the CollieTax tools give no tax advice: they keep your books and prepare forms for you to confirm.
+
+## Money
+
+No CollieTax tool moves money. Money moves only when you act on a CollieTax page, signed in to your account:
+
+- **Forms**: you read a batch of forms on its review page and select Confirm. Confirm sets aside the batch's fee, if it has one, from your CollieTax credits: a form the agency accepts spends its part, and a form it rejects, or a batch you withdraw, gives it back. Only a confirmed batch is filed. A tax payment by bank withdrawal that an IRS return carries uses the bank account you gave, and the IRS takes it only after the return you confirmed is filed.
+- **A bookkeeping plan**: you start or upgrade a plan on your Billing page, where the confirmation shows the price and that the plan renews each month, or CollieTax's team sets a plan you asked for there.
+- **Credits**: you add them by paying an invoice, by card or by bank transfer.
