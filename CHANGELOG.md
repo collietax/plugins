@@ -2,6 +2,10 @@
 
 Also at https://collietax.com/changelog.
 
+## 0.5.13 (2026-12-09)
+
+- Smaller fixes to the skills your AI agent follows.
+
 ## 0.5.12 (2026-12-09)
 
 - Smaller fixes to the skills your AI agent follows.
