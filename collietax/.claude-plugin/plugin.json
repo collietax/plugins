@@ -1,8 +1,8 @@
 {
   "name": "collietax",
   "displayName": "CollieTax",
-  "version": "0.5.13",
-  "description": "Bookkeeping and tax forms in your AI agent: keep a business's books from its statements, and prepare payroll returns, W-2s and 1099s for you to review and confirm.",
+  "version": "0.5.14",
+  "description": "Bookkeeping in your AI agent: keep a business's books from its bank and card statements and see its reports.",
   "author": {
     "name": "CollieTax",
     "email": "hello@collietax.com",
@@ -17,12 +17,6 @@
   "documentationUrl": "https://collietax.com/agents",
   "keywords": [
     "bookkeeping",
-    "tax",
-    "1099",
-    "w-2",
-    "payroll",
-    "irs",
-    "e-file",
     "accounting",
     "small-business"
   ]

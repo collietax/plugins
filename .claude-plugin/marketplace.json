@@ -5,13 +5,13 @@
     "email": "hello@collietax.com"
   },
   "metadata": {
-    "description": "The CollieTax plugin: bookkeeping and tax in your AI agent."
+    "description": "The CollieTax plugin: bookkeeping in your AI agent."
   },
   "plugins": [
     {
       "name": "collietax",
       "source": "./collietax",
-      "description": "Bookkeeping and tax forms in your AI agent: keep a business's books from its statements, and prepare payroll returns, W-2s and 1099s for you to review and confirm."
+      "description": "Bookkeeping in your AI agent: keep a business's books from its bank and card statements and see its reports."
     }
   ]
 }
